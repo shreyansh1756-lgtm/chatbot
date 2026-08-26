@@ -1,0 +1,5 @@
+torch
+transformers
+numpy
+python-dotenv
+flask
